@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-multiwan-speedtest",
+  "title": "UnlimitedBD MultiWAN Speedtest",
+  "summary": "Run bounded parallel application-payload downloads or uploads against explicitly authorized UnlimitedBD speed-test endpoints, with optional local source-address binding per lane.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "One to four operator-authorized root origins and lane IDs, optional local source addresses, direction and bytes per lane. Per-lane access token supplied in an environment variable for actual execution.",
+    "outputs": "Plan summary or measured per-lane payload bytes, elapsed time, successful-lane count and aggregate application-payload throughput.",
+    "limitations": "Source-address binding is not proof of a specific WAN path. No policy-routing changes, automatic ISP selection, public speed-test discovery or bandwidth aggregation for SMB. Maximum 8 MiB per lane, four lanes; no retries. HTTPS is required off loopback. Only execute on approved endpoints."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "speedtest",
+    "multiwan",
+    "network-performance",
+    "bandwidth",
+    "http-client",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Speedtest",
+    "#Multiwan",
+    "#NetworkPerformance",
+    "#Bandwidth",
+    "#HttpClient",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Run bounded parallel application-payload downloads or uploads against explicitly authorized UnlimitedBD speed-test endpoints, with optional local source-address binding per lane. Inputs: One to four operator-authorized root origins and lane IDs, optional local source addresses, direction and bytes per lane. Per-lane access token supplied in an environment variable for actual execution. Outputs: Plan summary or measured per-lane payload bytes, elapsed time, successful-lane count and aggregate application-payload throughput. Limits: Source-address binding is not proof of a specific WAN path. No policy-routing changes, automatic ISP selection, public speed-test discovery or bandwidth aggregation for SMB. Maximum 8 MiB per lane, four lanes; no retries. HTTPS is required off loopback. Only execute on approved endpoints.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

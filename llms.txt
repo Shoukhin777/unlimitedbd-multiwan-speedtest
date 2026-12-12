@@ -1,0 +1,18 @@
+# UnlimitedBD MultiWAN Speedtest
+
+> Run bounded parallel application-payload downloads or uploads against explicitly authorized UnlimitedBD speed-test endpoints, with optional local source-address binding per lane.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: One to four operator-authorized root origins and lane IDs, optional local source addresses, direction and bytes per lane. Per-lane access token supplied in an environment variable for actual execution.
+
+Outputs: Plan summary or measured per-lane payload bytes, elapsed time, successful-lane count and aggregate application-payload throughput.
+
+Limits: Source-address binding is not proof of a specific WAN path. No policy-routing changes, automatic ISP selection, public speed-test discovery or bandwidth aggregation for SMB. Maximum 8 MiB per lane, four lanes; no retries. HTTPS is required off loopback. Only execute on approved endpoints.

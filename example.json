@@ -1,0 +1,11 @@
+{
+  "direction": "download",
+  "bytes_per_lane": 4096,
+  "lanes": [
+    {
+      "id": "a",
+      "origin": "http://127.0.0.1:8765",
+      "source_ip": "127.0.0.1"
+    }
+  ]
+}
